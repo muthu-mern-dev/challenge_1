@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    table,td{
+        border: 5px solid black;
+        margin:auto;
+        padding:10px;
+    }
+    button {
+        display: block;
+        margin: auto;
+        margin-top: 10px;  
+        padding: 10px 20px;
+    }
+    
+</style>
+<body>
+    <table>
+        <tr>
+            <td>
+                <label>Enter your name</label>
+                <input type="text" id="names" palceholder="name">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label>Enter your email</label>
+                <input type="email" id="emails" palceholder="email">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label>Enter your feedback</label>
+                <textarea id="feedback" palceholder="feedback"></textarea>
+            </td>
+        </tr>
+        </table>
+        <button onclick="handlingsubmit()">Submit</button>
+        <script>
+            function handlingsubmit()
+            {
+                var name=document.getElementById("names")
+                name.style.color="green";
+                var email=document.getElementById("emails")
+                email.style.color="blue";
+                var feedback=document.getElementById("feedback")
+                feedback.style.color="red";
+            }
+        </script>
+    
+    
+</body>
+</html>
